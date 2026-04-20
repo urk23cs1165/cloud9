@@ -1,0 +1,52 @@
+PART 1: Create a Folder
+Go to ☰ Menu → IAM & Admin → Manage Resources
+At top, make sure you are at Organization level
+Click Create Folder
+Fill values:
+Name: test-folder
+
+👉 Click Create
+
+✔️ Folder created under organization
+
+🔹 PART 2: Move/Create Project inside Folder (IMPORTANT)
+
+👉 Either:
+
+Option A (Create new project inside folder)
+Click Create Project
+Set:
+Name: test-project
+Location: ❗ select test-folder
+Click Create
+Option B (Move existing project)
+Select project
+Click Move
+Choose test-folder
+🔹 PART 3: Assign IAM Role at Folder Level
+Click test-folder
+Go to Permissions tab
+Click Grant Access
+Fill:
+Principal: test-user@gmail.com
+Role:
+👉 choose something like Viewer (or as lab specifies)
+
+👉 Click Save
+
+🔹 PART 4: Verify Policy Inheritance
+Open the project inside the folder (test-project)
+Go to IAM (Permissions)
+
+✔️ You will see:
+
+The same user (test-user@gmail.com)
+Role inherited from folder
+
+👉 It will show as “Inherited from folder”
+
+✅ Final Output
+Folder created ✔️
+Project inside folder ✔️
+IAM role assigned at folder level ✔️
+Role inherited by project ✔️
